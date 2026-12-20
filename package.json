@@ -42,14 +42,14 @@
   },
   "dependencies": {
     "@inquirer/prompts": "8.8.1",
-    "markdown-it": "15.0.3",
-    "node-html-parser": "9.0.17"
+    "markdown-it": "15.1.0",
+    "node-html-parser": "9.0.22"
   },
   "devDependencies": {
     "@stylistic/stylelint-config": "5.0.0",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "esbuild": "0.28.2",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "sass": "1.109.0",
     "stylelint": "17.16.0",
     "stylelint-config-recess-order": "7.10.2",
