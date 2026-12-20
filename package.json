@@ -43,7 +43,7 @@
   "dependencies": {
     "@inquirer/prompts": "8.8.1",
     "markdown-it": "15.0.3",
-    "node-html-parser": "9.0.17"
+    "node-html-parser": "9.0.22"
   },
   "devDependencies": {
     "@stylistic/stylelint-config": "5.0.0",
